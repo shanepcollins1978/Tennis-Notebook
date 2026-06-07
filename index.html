@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1f5c4d" />
+  <title>Shane's Tennis Notebook</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Tennis Training Notes</p>
+        <h1>Shane's Tennis Notebook</h1>
+        <p class="subhead">Keep your tennis notes, reminders, and practice videos organized by stroke and movement pattern.</p>
+      </div>
+    </header>
+
+    <section class="panel top-tools">
+      <label for="searchInput">Search notes</label>
+      <input id="searchInput" type="search" placeholder="Search backhand, serve, footwork..." />
+      <button id="clearSearch" type="button">Clear</button>
+    </section>
+
+    <section class="grid" id="sectionsContainer"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
